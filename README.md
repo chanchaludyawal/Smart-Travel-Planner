@@ -1,2 +1,2 @@
-# Quote with Gardern
+# Quote with Garden
 Smart Travel Planner
