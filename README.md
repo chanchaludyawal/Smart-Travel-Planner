@@ -1,2 +1,2 @@
-# Smart-Travel-Planner
+# Quote with Gardern
 Smart Travel Planner
